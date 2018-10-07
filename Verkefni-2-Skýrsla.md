@@ -9,5 +9,5 @@ Leikurinn er platformer þar sem þú átt að ná lykli til að opna hurðina t
 https://phaser.io/tutorials/making-your-first-phaser-3-game/index
 
 Ókláruð virkni:
-Stytta kóða, helst animations, ef það væru fleiri animations yrði þetta mjög langur kóði. Bæta við fleiri enemies  t.d á platforma og Geta hoppað á enemies til að "drepa þá".
+Stytta kóða, helst animations, ef það væru fleiri animations yrði þetta mjög langur kóði. Bæta við fleiri enemies  t.d á platforma, Geta hoppað á enemies til að "drepa þá" og bæta við restart takka.
 
