@@ -1,7 +1,7 @@
 Höfundur: Sighvatur Sveinsson
 
 Spilanlegur leikur: https://sighvatursveinsson.github.io/<br>
-Upptaka: http://youtu.be/FLq_x3WEldI?hd=1
+Upptaka: https://www.youtube.com/watch?v=FLq_x3WEldI&feature=youtu.be&hd=1
 
 Leikurinn er platformer þar sem þú átt að ná lykli til að opna hurðina til að vinna. Ef þú nærð öllum stjörnunum færðu bonus stig. Ef þú snertir óvini tapar þú. Það er ekki hægt að taka upp hljóð með free Screen Recorder (þarft premium) en það er hljóð í leiknum.
 
