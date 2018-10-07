@@ -1,8 +1,9 @@
 Höfundur: Sighvatur Sveinsson
 
 Spilanlegur leikur: https://sighvatursveinsson.github.io/
+Upptaka: 
 
-Leikurinn er platformer þar sem þú átt að ná lykli til að opna hurðina til að vinna. Ef þú nærð öllum stjörnunum færðu bonus stig. Ef þú snertir óvini tapar þú.
+Leikurinn er platformer þar sem þú átt að ná lykli til að opna hurðina til að vinna. Ef þú nærð öllum stjörnunum færðu bonus stig. Ef þú snertir óvini tapar þú. Það er ekki hægt að taka upp hljóð með free Screen Recorder (þarft premium) en það er hljóð í leiknum.
 
 Ókláruð virkni:
 Stytta kóða, fleiri enemies, hoppa á enemies til að "drepa þá"
